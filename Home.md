@@ -1,19 +1,19 @@
 # Summer activity lists
 1.	https://www.care.com/c/stories/3331/101-fun-things-to-do-with-kids-this-summer/
-2.	Bake cookies for ice cream sandwiches.
+2.	Bake cookies for ice cream sandwiches. - https://www.care.com/a/6-easy-cookie-recipe-ideas-20150408122357
 3.	Volunteer at a nature center.
-4.	Make a photo journal or a family yearbook.
+4.	Make a photo journal or a family yearbook. http://www.care.com/child-care-ages-13-15-create-a-family-yearbook-p1017-q6549274.html
 5.	Have a luau in the backyard.
 6.	Visit the beach and collect shells.
 7.	Make a fort out of cardboard boxes.
 8.	Visit a farmer's market.
-9.	Stage an A to Z scavenger hunt, where you have to find something that starts with every letter. Here are 8 more scavenger hunt ideas.
+9.	Stage an A to Z scavenger hunt, where you have to find something that starts with every letter. Here are 8 more scavenger hunt ideas.http://www.care.com/child-care-8-scavenger-hunt-ideas-for-kids-p1017-q35468460.html
 10.	Pick berries.
 11.	Have a picnic at a state park.
-12.	Make ice cream. Tipograph loves using YayLab's ice cream ball, which you fill with ice cream base and kick around until frozen.
+12.	<a href="https://www.care.com/a/healthy-homemade-ice-cream-your-kids-will-love-20150331133337"> Make ice cream</a>. Tipograph loves using <a href="http://www.industrialrev.com/ice-cream-balls/">YayLab's ice cream ball</a>, which you fill with ice cream base and kick around until frozen.
 13.	Go canoeing at a local lake.
 14.	Build a sandcastle.
-15.	Write and illustrate your own book and have it published into an actual hardcover book using IlluStory.
+15.	Write and illustrate your own book and have it published into an actual hardcover book using <a href="https://www.amazon.com/Creations-by-You-IKR-IlluStory/dp/0963679600"> IlluStory</a>.
 16.	Forget cooking -- set up an ice cream sundae buffet for dinner.
 17.	Clean up trash at a local park.
 18.	Have a backyard campfire...or just use the grill! Roast hot dogs on sticks, pop popcorn and finish off with s'mores.
@@ -22,11 +22,11 @@
 21.	Head to a creek and look at the ducks. (See some duck games)
 22.	Set up a lemonade stand.
 23.	Have a water balloon fight.
-24.	Practice your origami skills and make objects to hang from the ceiling.
+24.	Practice your origami skills and make objects to hang from the ceiling. https://www.care.com/c/stories/3885/17-easy-construction-paper-crafts-that-any-ki/
 25.	Go biking on a trail
 26.	Interview an older relative about what life was like when they were young.
 27.	Plan a picnic at a local park -- or in your backyard.
-28.	Print out a list of children's books that have won Caldecott Medals. Visit the local library throughout the summer and try to read as many as you can.
+28.	Print out a list of children's books that have won Caldecott Medals. Visit the local library throughout the summer and try to read as many as you can. http://www.ala.org/alsc/awardsgrants/bookmedia/caldecottmedal/caldecottwinners/caldecottmedal
 29.	Create salad spinner art: Place circles of paper inside a cheap salad spinner, dab tempera paints on top, cover and spin away.
 30.	Practice making interesting shadow puppets and then put on a show with your characters.
 31.	Plant a garden of herbs and veggies.
@@ -35,7 +35,7 @@
 34.	Have an outdoor painting party using huge canvases or cardboard.
 35.	Visit a fish hatchery.
 36.	Plant a butterfly garden with flowers.
-37.	Pretend to be pirates for a day -- dress up in costumes, plan a treasure hunt and talk like a pirate.
+37.	Pretend to be pirates for a day -- dress up in costumes, plan a treasure hunt and talk like a pirate. http://www.talklikeapirate.com/juniorpirates.html
 38.	Make an indoor sandbox using colored rice: mix 4 cups of rice with 3 tablespoons of rubbing alcohol and a few drops of food coloring and let dry overnight.
 39.	Turn the backyard into a carnival -- set up a face painting area and games like ring toss.
 40.	Make totem poles out of paper towel rolls and decorate them.
@@ -49,14 +49,14 @@
 48.	Break out your baseball gloves and start a game, sandlot style. (3 baseball games you can play without a team)
 49.	Make paper boats and race them in a kiddie pool using straws to propel them.
 50.	Play mini-golf -- or set up a course in your driveway by laying different size containers on their sides.
-51.	Make your own colored sand and create sand art.
+51.	Make your own colored sand and create sand art. http://www.craftelf.com/General_Crafts_Sand_Art.htm
 52.	Get a map of the United States and mark off all the exciting places you want to visit -- create the ultimate road trip.
-53.	Set up a net and play badminton and volleyball. Or try one of these 11 Backyard Games for Kids.
+53.	Set up a net and play badminton and volleyball. Or try one of these 11 Backyard Games for Kids. http://www.care.com/child-care-11-backyard-games-for-kids-p1017-q34087519.html
 54.	Visit an amusement park or water park.
 55.	Wade through a stream and search for minnows or tadpoles.
 56.	Go zip-lining.
 57.	Have a tricycle race at the park.
-58.	Investigate an ethnic grocery store and make lunch using interesting spices and kid-friendly international recipes.
+58.	Investigate an ethnic grocery store and make lunch using interesting spices and kid-friendly international recipes. http://www.care.com/child-care-5-kid-friendly-international-foods-p1017-q21361999.html
 59.	Visit a fire station.
 60.	Collect rocks and paint them to use as paperweights or pet rocks.
 61.	Go roller skating.
@@ -71,7 +71,7 @@
 70.	Go horseback riding.
 71.	Make popsicles in Dixie cups using fruit juices.
 72.	Catch fireflies in a jar (and let them go at the end of the night).
-73.	Stage your own Summer Olympics with races, hurdles and relays.
+73.	Stage your own Summer Olympics with races, hurdles and relays. http://www.care.com/child-care-fun-games-to-teach-kids-about-the-summer-olympics-p1017-q17278398.html
 74.	Create a backyard circus -- kids can pretend to be animals and dress up as clowns.
 75.	Decorate bikes and have a neighborhood Fourth of July parade.
 76.	Take a sewing/crochet/knitting class.
@@ -84,7 +84,7 @@
 83.	Visit a cave.
 84.	Get a map of your area, mark off all the local parks -- then visit them, take pictures and vote for your favorite.
 85.	Take in a fireworks exhibit.
-86.	Make crafts with recyclable items like stickers using old photos, magazines and repositionable glue.
+86.	Make crafts with recyclable items like stickers using old photos, magazines and repositionable glue. http://www.care.com/child-care-carecom-interview-series-top-5-recycled-craft-ideas-p1017-q16409198.html
 87.	Make your own hard-to-pop bubbles with 1 cup of distilled water, 2 tablespoons of Dawn dish soap and 1 tablespoon of glycerin.
 88.	Paint canvas sneakers with fabric paint pens or acrylic paint.
 89.	Create three dimensional buildings using toothpicks and mini marshmallows.
@@ -149,7 +149,7 @@
 148.	45. Make cupcakes for a friend.
 149.	46. Set up indoor bowling using empty water bottles and a tennis ball.
 150.	47. Create snowflakes out of sheet paper.
-151.	48. Make your own lava lamp and make science fun for kids.
+151.	48. Make your own lava lamp and make science fun for kids. https://www.youtube.com/watch?v=X3dMsEfuqQ0
 152.	49. Plant indoor flower pots or herbs.
 153.	50. Play Follow the Leader.
 154.	51. Make your own tic-tac-toe or hangman games.
@@ -204,67 +204,67 @@
 203.	100. Learn how to sew, and make hats with colorful pompons for yourself.
 204.	101. Create colorful bracelets and necklaces for friends and family out of colored thread.
 205.	•  
-Pool Noodle Horses
+Pool Noodle Horses http://mycrazyblessedlife.com/2013/05/13/pool-noodle-horses/
 Add a little more fun to a day in the pool with these pool noodle horses. Your little ones will love to ride around on their customized ponies.
-206.	•  Butterfly Beach Bucket
+206.	•  Butterfly Beach Bucket http://kidssummerbucketlist.blogspot.com/2016/03/how-to-make-butterfly-beach-bucket.html
 This reusable chalkboard beach bucket is a great craft your kids can help make in preparation for a trip to the beach. Inexpensive and surprisingly easy.
-207.	•  Firework Painting
+207.	•  Firework Painting http://www.jugglingwithkids.com/2012/07/firework-painting.html
 Get patriotic with exploding firework paintings that are inexpensive and easy-to-make. These paintings will bring the Fourth of July fireworks home when the real ones aren't accessible.
 208.	•   Summer Skies Jell-O Snack
 209.	Summer Skies Jell-O Snack
 210.	Replicate the bright blue skies this summer with a few boxes of blue Jell-O and whipped cream. This tasty treat is easy to make and can bring the sunshine without the heat. 
-211.	•  Egg Carton Sail Boat
+211.	•  Egg Carton Sail Boat http://lifeatthezoo.com/2012/09/egg-carton-craft-ideas-boats/
 Sail away with your kids on this easy-to-make egg carton boat that's perfect for summer pool days. Great for all ages, with a bit of help for younger kids.
-212.	•  Glow-in-the-Dark Jellyfish
+212.	•  Glow-in-the-Dark Jellyfishhttp://www.craftiments.com/2013/04/glow-in-dark-jellyfish-craft.html
 Turn off the lights and watch these jellyfish glow. Bring the ocean home with these amazingly realistic sea creatures that are a blast to make.
-213.	•  Craft Stick Airplane
+213.	•  Craft Stick Airplane http://preschoolpowolpackets.blogspot.jp/2013/06/craft-stick-airplane.html
 Channel the Wright Brothers by inventing a craft stick model airplane fit for the skies. Future pilots will love this activity!
-214.	•  Flower Crown
+214.	•  Flower Crown http://www.makelifelovely.com/2013/06/diy-flower-crown.html
 These flower crowns are easy to make, and perfect for complimenting your kids' fairy costumes! You could wear these with a costume, or even for a fun, spring or summer bohemian look.
-215.	•  Rainbow Bright Paper Lantern
+215.	•  Rainbow Bright Paper Lantern http://www.theswelldesigner.com/2011/03/make-rainbow-bright-paper-lantern.html
 216.	 
 Quick and inexpensive to make, this paper lantern shines summer into your home. Practice fine motor skills with your young ones, as they glue each square to create a beautiful paper mosaic.
-217.	•  Painted Nature Collage
+217.	•  Painted Nature Collage http://www.two-daloo.com/2013/04/23/toddler-art-tuesdays-painted-nature-collage-and-nature-art-roundup/
 A beautiful, memorable piece of artwork you can make, using anything found in nature. From shells to twigs, combine it all into a framed snapshot of summer family fun.
-218.	•  Rainbow Sea Shells
+218.	•  Rainbow Sea Shells http://theeducatorsspinonit.com/2013/04/rainbow-sea-shells-after-school-link-up.html
 Gather all of the shells your kids have collected along the beach and turn them into a summer rainbow. This craft is especially great for little hands.
-219.	•  Pet Rocks
+219.	•  Pet Rocks http://fun-a-day.com/fun-with-pet-rocks-a-camping-themed-craft/
 The perfect summer craft for all ages, these pets require nothing more than a rock from the backyard and some paint.
-220.	•  Fairy Houses
+220.	•  Fairy Houses http://inevergrewup.net/fairy-houses/
 Anyone can make a boring old birdhouse. Instead, repurpose a wooden birdhouse into a fairy house little girls will love. Grab some spray paint and glue and create this adorable garden masterpiece.
-221.	•  Yarn Art Rainbow
+221.	•  Yarn Art Rainbow http://craftsncoffee.com/2013/05/31/colorful-kids-craft-how-to-make-a-yarn-art-rainbow-picture/
 For a summer craft perfect for older kids, help them create a colorful 3D rainbow picture that pops out of the frame.
-222.	•  Giant Sun Weaving
+222.	•  Giant Sun Weaving http://twigandtoadstool.blogspot.ca/2010/06/here-comes-sun-week-lets-weave-giant.html
 Inexpensive and easy to make, this weaved sun is a perfect fit for the summer sunny weather. Create a vibrant sun that will shine year round.
-223.	•  Frog Baseball Hat
+223.	•  Frog Baseball Hat http://craftsbyamanda.com/2010/06/frog-baseball-hat.html
 224.	 
 This happy hopping amphibian will protect your kids' faces from the summer sun, while attracting compliments for days. Perfect craft for nannies and children to do on a rainy day indoors. 
-225.	•  Tie Dye Tote
+225.	•  Tie Dye Tote http://www.thegunnysack.com/2013/06/tie-dye-tote-tween-summer-craft-idea.html
 Kids will love creating their own personalized tote, perfect for beach days or everyday fun. Complex designs work great for older kids and simple options allow younger kids to enjoy too.
-226.	•  Sea Shell Turtle
+226.	•  Sea Shell Turtle http://www.thechirpingmoms.com/2013/06/5-simple-summer-crafts-for-kids.html
 These adorable sea shell turtles are a great way to turn your beach findings into a cheerful friend perfect for land or sea.
-227.	•  Sunflower Marshmallow Pops
+227.	•  Sunflower Marshmallow Popshttp://thedecoratedcookie.com/2012/07/sunflower-marshmallow-pops-two-ways/
 These sunflowers are so scrumptious they almost look good enough to eat! And your kids will love the surprise that they can snack on this marshmallow pop flower.
-228.	•  Garden Rock Caterpillar
+228.	•  Garden Rock Caterpillar http://www.nelliebellie.com/garden-rock-caterpillar/
 Make this cute garden creature with your own Very Hungry Caterpillar. All it takes is a just a few rocks and your favorite colors. A perfect craft for all ages, enjoy the warm weather by creating this summer critter outdoors.
-229.	•  Cheerios Hanging Bird Feeder
+229.	•  Cheerios Hanging Bird Feeder http://www.bystephanielynn.com/2011/06/use-cheerios-to-make-a-cool-hanging-bird-feeder.html
 Take your children's favorite snack and style the perfect bird feeder for the summer wildlife. These fun feeders will bring all the birds and neighbors to your yard.
  
-230.	•  Rainbow Necklace
+230.	•  Rainbow Necklace http://handsonaswegrow.com/sort-by-size-activity-rainbow-necklace/
 231.	 
 Teach your preschooler the colors of the rainbow through this fun and easy necklace craft. Make the circles different sizes for an added lesson about shapes.
  
 232.	 
-233.	•  Sun Melted Crayon Art
+233.	•  Sun Melted Crayon Art http://www.clumsycrafter.com/2012/07/sun-melted-crayon-art/
 Summer's extreme heat lends a helping hand with this melting craft. Simple and affordable, this crayon art uses every color in the box to make melted masterpieces.
  
-234.	•  Flower Prints
+234.	•  Flower Printshttp://www.lilsugar.com/Flower-Print-Kids-Craft-24014780#read-more
 Make this easy, kid-friendly flower print craft with the summer blossoms you find outdoors.
  
 235.	•  I'm Your Biggest Fan Paper Fans
 Cool your kids off after an active day in the sun with these fun fans. Choose any pattern to customize your fan or print out the templates -- anything goes.
  
-236.	•  Cotton Ball and Yarn Rainbow
+236.	•  Cotton Ball and Yarn Rainbow http://raisingmytwogirls.blogspot.jp/2012/06/preschool-at-home-week-8-noahs-ark.html
 Grab some glue, a handful of cotton balls and yarn to create a stunning cloud bursting with a beautiful rainbow. Easy to make, this craft is fantastic for kids of all ages.
  
 237.	•  DIY Hula Hoop
@@ -284,13 +284,13 @@ Print your kids' designs onto a t-shirt for a personalized piece of clothing you
 243.	•  DIY Paper Kite
 Make your own kite fit for a day of fun in the sun. Spark your kid's creativity with stencils and stamps to decorate with.
  
-244.	•  Flower Prints from Soda Bottles
+244.	•  Flower Prints from Soda Bottles http://innerchildfun.com/2010/03/flower-prints-from-soda-bottles.html
 This is the perfect indoors craft when you're in the mood to enjoy your home. Recycle soda bottles for a simple and inexpensive way to paint bright summer flowers.
  
-245.	•  Coffee Filter Umbrellas
+245.	•  Coffee Filter Umbrellas http://www.sunnywithachanceofsprinkles.com/2013/03/toddler-activity-coffee-filter-umbrellas.html
 Toddlers and young kids will love creating these colorful mini umbrellas that catch sun rays in your window. Some help required to add the finishing touches to these pretty parasols.
  
-246.	•  Personalized Terra Cotta Pots
+246.	•  Personalized Terra Cotta Potshttp://mamasmiles.com/spring-crafts-for-kids-decorate-terra-cotta-pots/
 Celebrate summer gardening with these unique terra cotta pots. A perfect craft for when you're entertaining a group of kids.
  
 247.	•  Toucan Craft
@@ -299,13 +299,13 @@ Your kids will love this feathery friend and you'll love how quick and easy it i
 248.	•  Nature Collage Suncatcher
 Catch the bright summer sun with these beautiful nature-inspired sun catchers. Add flowers and leaves from your garden to make this custom collage.
  
-249.	•  DIY Kaleidoscope
+249.	•  DIY Kaleidoscope http://deceptivelyeducational.blogspot.com/2013/04/diy-kaleidoscope.html
 An inexpensive science lesson, this craft will surprise you with how simple it is to make your own kaleidoscope.
  
-250.	•  Shaving Cream Marbled Rainbows
+250.	•  Shaving Cream Marbled Rainbowshttp://thechocolatemuffintree.blogspot.com/2012/03/shaving-cream-marbled-rainbows.html
 Enjoy a rainy day inside and grab some shaving cream to create a marbled masterpiece. Young and older kids will love the messy art time.
  
-251.	•  Turtle Herb Planters
+251.	•  Turtle Herb Planters http://www.readingconfetti.com/2013/05/kid-made-turtle-herb-planters.html
 252.	
 
 
